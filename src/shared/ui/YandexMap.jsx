@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { loadYandexMaps } from '../api/yandexMaps.js';
 
-// Координаты передаются как [широта, долгота].
 export default function YandexMap({ apiKey, language = 'ru', center, position, messages }) {
   const containerRef = useRef(null);
   const mapRef = useRef(null);

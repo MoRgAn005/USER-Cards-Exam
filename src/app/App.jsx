@@ -2,8 +2,7 @@ import { useEffect } from 'react';
 import { HashRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Header } from '@/widgets/header';
-import { CatalogPage } from '@/pages/catalog';
-import { MapPage } from '@/pages/map';
+import { UsersPage } from '@/pages/users';
 
 export default function App() {
   const { i18n } = useTranslation();
@@ -17,8 +16,7 @@ export default function App() {
       <Header />
       <main className="container">
         <Routes>
-          <Route path="/" element={<CatalogPage />} />
-          <Route path="/map" element={<MapPage />} />
+          <Route path="/" element={<UsersPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>

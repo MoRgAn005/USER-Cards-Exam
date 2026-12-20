@@ -1,4 +1,22 @@
 {
+  "users": {
+    "title": "Users",
+    "search": "Name or email",
+    "age": "Age",
+    "gender": "Gender",
+    "male": "Male",
+    "female": "Female",
+    "country": "Country",
+    "city": "City",
+    "any": "Any",
+    "total": "Found: {{count}}",
+    "empty": "No users found.",
+    "error": "Could not load users. Check your connection.",
+    "birthDate": "Date of birth",
+    "phone": "Phone",
+    "registered": "Registration date",
+    "coordinates": "Coordinates from API"
+  },
   "products": "Product cards",
   "map": "Map",
   "language": "Language",

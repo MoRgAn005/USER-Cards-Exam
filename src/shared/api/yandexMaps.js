@@ -1,5 +1,3 @@
-// Загружает официальный JS API Яндекс Карт 2.1.
-// У каждого языка — своё пространство имён, чтобы переключение работало без перезагрузки страницы.
 const requests = new Map();
 
 export function loadYandexMaps(apiKey, language) {

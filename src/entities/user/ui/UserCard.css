@@ -1,0 +1,51 @@
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.user-card {
+  background: rgb(255, 255, 255);
+  border: 1px solid #ffffff;
+  border-radius: 10px;
+  padding: 16px;
+  overflow-wrap: anywhere;
+}
+
+.user-card img,
+.user-details img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.user-card h3 {
+  margin: 8px 0;
+  font-size: 18px;
+}
+
+.user-card p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.user-card .ui-button {
+  margin-top: 8px;
+}
+
+.user-details {
+  overflow-wrap: anywhere;
+  margin-bottom: 16px;
+}
+
+.user-details p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.user-details .ui-map {
+  height: 240px;
+  margin-top: 8px;
+}
